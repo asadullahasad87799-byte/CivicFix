@@ -102,6 +102,7 @@ CivicFix/
 ### Prerequisites
 - **XAMPP** (Apache + MySQL/MariaDB + PHP 8.0+) installed at `C:\xampp`
 - **Python 3.9+** (Optional — for running the standalone Flask AI microservice on port `5000`; the platform also includes a built-in zero-downtime PHP AI fallback)
+- **Git** installed and available in PowerShell. Run `git --version` to verify before cloning.
 
 ### Step 1: Clone the Repository into XAMPP `htdocs`
 ```powershell
