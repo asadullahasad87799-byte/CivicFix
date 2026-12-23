@@ -107,7 +107,7 @@ CivicFix/
 ### Step 1: Clone the Repository into XAMPP `htdocs`
 ```powershell
 cd C:\xampp\htdocs
-git clone https://github.com/<your-github-username>/CivicFix.git
+git clone https://github.com/asadullahasad87799-byte/CivicFix.git
 cd CivicFix
 ```
 
